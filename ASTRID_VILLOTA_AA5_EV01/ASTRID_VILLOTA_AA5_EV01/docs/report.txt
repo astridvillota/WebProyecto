@@ -1,0 +1,9 @@
+EVIDENCIA GA7-220501096-AA5-EV01
+Proyecto SACM - API REST Node.js
+
+Incluye:
+- Servicios para registro e inicio de sesión (POST /api/auth/register, POST /api/auth/login)
+- Validaciones con Joi
+- CRUD completo para citas (endpoints bajo /api/appointments)
+- Autenticación con JWT
+- Instrucciones para instalación y ejecución en README.md

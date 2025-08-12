@@ -1,0 +1,7 @@
+Importar la colección Postman (archivo JSON en la carpeta postman/) y ejecutar las pruebas:
+- Register: POST http://localhost:3000/api/auth/register
+- Login: POST http://localhost:3000/api/auth/login
+- Crear Cita: POST http://localhost:3000/api/appointments (Autorización Bearer <token>)
+- Listar Citas: GET http://localhost:3000/api/appointments (Autorización Bearer <token>)
+- Actualizar Cita: PUT http://localhost:3000/api/appointments/:id (Autorización Bearer <token>)
+- Eliminar Cita: DELETE http://localhost:3000/api/appointments/:id (Autorización Bearer <token>)

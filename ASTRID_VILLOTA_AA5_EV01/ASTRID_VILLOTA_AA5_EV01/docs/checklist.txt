@@ -1,0 +1,9 @@
+EVIDENCIA GA7-220501096-AA5-EV01 - Lista de Chequeo
+
+No.  VARIABLES/INDICADORES DE LOGRO     CUMPLE  OBSERVACIONES
+1.   Realiza un servicio para ser utilizado en un registro.    SI
+2.   Realiza un servicio para ser utilizado en un inicio de sesión SI
+3.   Realiza las validaciones de verificación correctamente   SI
+4.   Utiliza herramientas de versionamiento para la creación de proyecto   SI
+
+Repositorio: https://github.com/astridvillota/sacm-node-api
